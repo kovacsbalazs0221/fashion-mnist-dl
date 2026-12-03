@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+# a nyers adat nagyobb, mint a GitHub webes feltöltési korlátja (25 MB); letöltés: README
+data/raw/*.gz
