@@ -1,0 +1,145 @@
+{
+  "top_confusions": [
+    {
+      "valodi": "Póló/felső",
+      "becsult": "Ing",
+      "db": 105
+    },
+    {
+      "valodi": "Ing",
+      "becsult": "Póló/felső",
+      "db": 68
+    },
+    {
+      "valodi": "Pulóver",
+      "becsult": "Ing",
+      "db": 56
+    },
+    {
+      "valodi": "Ing",
+      "becsult": "Kabát",
+      "db": 53
+    },
+    {
+      "valodi": "Kabát",
+      "becsult": "Ing",
+      "db": 47
+    },
+    {
+      "valodi": "Ing",
+      "becsult": "Pulóver",
+      "db": 38
+    },
+    {
+      "valodi": "Kabát",
+      "becsult": "Pulóver",
+      "db": 33
+    },
+    {
+      "valodi": "Sportcipő",
+      "becsult": "Bokacsizma",
+      "db": 30
+    }
+  ],
+  "total_errors": 679,
+  "most_confident_errors": [
+    {
+      "test_index": 2914,
+      "valodi": "Sportcipő",
+      "becsult": "Bokacsizma",
+      "magabiztossag": 1.0
+    },
+    {
+      "test_index": 787,
+      "valodi": "Nadrág",
+      "becsult": "Ruha",
+      "magabiztossag": 0.999
+    },
+    {
+      "test_index": 1111,
+      "valodi": "Póló/felső",
+      "becsult": "Ruha",
+      "magabiztossag": 0.998
+    },
+    {
+      "test_index": 3741,
+      "valodi": "Ing",
+      "becsult": "Táska",
+      "magabiztossag": 0.998
+    },
+    {
+      "test_index": 3084,
+      "valodi": "Kabát",
+      "becsult": "Ruha",
+      "magabiztossag": 0.998
+    },
+    {
+      "test_index": 3531,
+      "valodi": "Póló/felső",
+      "becsult": "Ruha",
+      "magabiztossag": 0.997
+    },
+    {
+      "test_index": 3262,
+      "valodi": "Ing",
+      "becsult": "Kabát",
+      "magabiztossag": 0.995
+    },
+    {
+      "test_index": 5520,
+      "valodi": "Sportcipő",
+      "becsult": "Bokacsizma",
+      "magabiztossag": 0.995
+    },
+    {
+      "test_index": 147,
+      "valodi": "Ing",
+      "becsult": "Ruha",
+      "magabiztossag": 0.994
+    },
+    {
+      "test_index": 5316,
+      "valodi": "Sportcipő",
+      "becsult": "Bokacsizma",
+      "magabiztossag": 0.993
+    },
+    {
+      "test_index": 5594,
+      "valodi": "Ing",
+      "becsult": "Pulóver",
+      "magabiztossag": 0.992
+    },
+    {
+      "test_index": 5806,
+      "valodi": "Ing",
+      "becsult": "Póló/felső",
+      "magabiztossag": 0.987
+    },
+    {
+      "test_index": 6127,
+      "valodi": "Ing",
+      "becsult": "Pulóver",
+      "magabiztossag": 0.985
+    },
+    {
+      "test_index": 9687,
+      "valodi": "Ing",
+      "becsult": "Pulóver",
+      "magabiztossag": 0.984
+    },
+    {
+      "test_index": 2548,
+      "valodi": "Pulóver",
+      "becsult": "Ing",
+      "magabiztossag": 0.983
+    },
+    {
+      "test_index": 8532,
+      "valodi": "Szandál",
+      "becsult": "Sportcipő",
+      "magabiztossag": 0.981
+    }
+  ],
+  "accuracy_when_confidence_above_0.9": 0.9888,
+  "share_of_test_with_confidence_above_0.9": 0.7943
+}

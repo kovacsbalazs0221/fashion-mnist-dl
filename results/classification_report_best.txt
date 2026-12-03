@@ -1,0 +1,18 @@
+Legjobb modell (validation alapján választva): JavitottCNN
+
+              precision    recall  f1-score   support
+
+  Póló/felső      0.909     0.869     0.889      1000
+      Nadrág      0.998     0.984     0.991      1000
+     Pulóver      0.907     0.897     0.902      1000
+        Ruha      0.929     0.943     0.936      1000
+       Kabát      0.904     0.897     0.901      1000
+     Szandál      0.988     0.985     0.986      1000
+         Ing      0.773     0.816     0.794      1000
+   Sportcipő      0.966     0.963     0.964      1000
+       Táska      0.989     0.996     0.993      1000
+  Bokacsizma      0.966     0.971     0.969      1000
+
+    accuracy                          0.932     10000
+   macro avg      0.933     0.932     0.932     10000
+weighted avg      0.933     0.932     0.932     10000

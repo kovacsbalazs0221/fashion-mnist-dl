@@ -1,0 +1,62 @@
+{
+  "Baseline_LogReg": {
+    "val_accuracy": 0.867,
+    "test_accuracy": 0.842,
+    "test_macro_precision": 0.8408,
+    "test_macro_recall": 0.842,
+    "test_macro_f1": 0.8411,
+    "test_roc_auc_ovr": 0.9837,
+    "params": 7850,
+    "train_seconds": 13.3,
+    "epochs_run": "-"
+  },
+  "MLP_Adam": {
+    "val_accuracy": 0.9028,
+    "test_accuracy": 0.89,
+    "test_macro_precision": 0.89,
+    "test_macro_recall": 0.89,
+    "test_macro_f1": 0.8896,
+    "test_roc_auc_ovr": 0.9913,
+    "params": 235146,
+    "train_seconds": 35.6,
+    "epochs_run": 20,
+    "train_minus_val_acc_gap": 0.0129
+  },
+  "MLP_SGD": {
+    "val_accuracy": 0.8703,
+    "test_accuracy": 0.8522,
+    "test_macro_precision": 0.8516,
+    "test_macro_recall": 0.8522,
+    "test_macro_f1": 0.8517,
+    "test_roc_auc_ovr": 0.9859,
+    "params": 235146,
+    "train_seconds": 33.8,
+    "epochs_run": 20,
+    "train_minus_val_acc_gap": -0.0201
+  },
+  "EgyszeruCNN": {
+    "val_accuracy": 0.9253,
+    "test_accuracy": 0.9169,
+    "test_macro_precision": 0.9176,
+    "test_macro_recall": 0.9169,
+    "test_macro_f1": 0.917,
+    "test_roc_auc_ovr": 0.9944,
+    "params": 421642,
+    "train_seconds": 121.0,
+    "epochs_run": 13,
+    "train_minus_val_acc_gap": 0.0581
+  },
+  "JavitottCNN": {
+    "val_accuracy": 0.9385,
+    "test_accuracy": 0.9321,
+    "test_macro_precision": 0.9329,
+    "test_macro_recall": 0.9321,
+    "test_macro_f1": 0.9324,
+    "test_roc_auc_ovr": 0.9962,
+    "params": 871978,
+    "train_seconds": 1523.1,
+    "epochs_run": 20,
+    "train_minus_val_acc_gap": -0.0203
+  },
+  "_best_by_validation": "JavitottCNN"
+}
