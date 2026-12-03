@@ -1,6 +1,6 @@
 # Ruházati termékek képosztályozása mély tanulással
 
-Mély tanulás projektfeladat. Ruhadarabokról készült 28×28-as szürkeárnyalatos képek besorolása 10 kategóriába (Fashion-MNIST). A projekt egy baseline modellt, két MLP-t és két CNN-t hasonlít össze, majd hibaelemzéssel és saliency mapekkel vizsgálja a legjobb modell döntéseit.
+Mély tanulás projektfeladat (Kovács Balázs, 2026). Ruhadarabokról készült 28×28-as szürkeárnyalatos képek besorolása 10 kategóriába (Fashion-MNIST). A projekt egy baseline modellt, két MLP-t és két CNN-t hasonlít össze, majd hibaelemzéssel és saliency mapekkel vizsgálja a legjobb modell döntéseit.
 
 ## 1. Probléma
 | | |
